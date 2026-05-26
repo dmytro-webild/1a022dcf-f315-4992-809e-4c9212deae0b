@@ -58,7 +58,6 @@ export default function LandingPage() {
           mediaAnimation="slide-up"
           imagePosition="right"
           fixedMediaHeight={true}
-          useInvertedBackground={true}
         />
       </div>
 
@@ -152,7 +151,7 @@ export default function LandingPage() {
           buttons={[
             { text: "Book Now for Eid", href: "https://wa.me/923360093234?text=Hello%2C%20I%27d%20like%20to%20book%20an%20Eid%20special%20appointment!" }
           ]}
-          background={{"variant":"glowing-orb"}}
+          background={{"variant":"sparkles-gradient"}}
           useInvertedBackground={true}
         />
       </div>
@@ -167,7 +166,6 @@ export default function LandingPage() {
             { items: [{ label: "WhatsApp: 03360093234", href: "https://wa.me/923360093234" }, { label: "Location: Lahore, Pakistan", href: "#contact" }] }
           ]}
           logoText="BJ Saloon Lahore"
-          useInvertedBackground={false}
         />
       </div>
     </ThemeProvider>
